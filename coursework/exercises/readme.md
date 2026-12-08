@@ -1,4 +1,4 @@
-1. Transformations de données <a href="../"><img align="right" src="../assets/Power_BI.svg" alt="Power BI" height="64px"></a>
+1. Transformations de données <a href="../../"><img align="right" src="../../assets/Power_BI.svg" alt="Power BI" height="64px"></a>
 2. Pivot des colonnes
 3. Remplir les cellules vides
 4. Séparer les données des colonnes
