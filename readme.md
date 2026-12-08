@@ -6,18 +6,18 @@
 
 </div>
 
-Projets de Business Intelligence avec Power BI, accompagnés du parcours de formation qui m'a permis de les réaliser.
+<!-- Projets de Business Intelligence avec Power BI, accompagnés du parcours de formation qui m'a permis de les réaliser.
 
-<!-- ## Projets
+## Projets
 
 Projet | Question abordée | Technologie | Aperçu
 ---|---|---|---
 [projet](projects/projet) | Question métier en une phrase | Power Query · DAX | ![](projects/nom-du-projet/images/cover.png) -->
 
-## formation
+## Formation
 Parcours d’apprentissage guidé, conservé en trace des compétences acquises..
 
-<details open>
+<details>
 <summary>Modules, travaux pratiques et exercices</summary>
 
 1. [Projet Cryptomonnaie](coursework/1_introduction)
