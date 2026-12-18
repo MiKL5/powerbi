@@ -6,13 +6,13 @@
 
 </div>
 
-<!-- Projets de Business Intelligence avec Power BI, accompagnés du parcours de formation qui m'a permis de les réaliser.
+Projets de Business Intelligence avec Power BI, accompagnés du parcours de formation qui m'a permis de les réaliser.
 
 ## Projets
 
 Projet | Question abordée | Technologie | Aperçu
 ---|---|---|---
-[projet](projects/projet) | Question métier en une phrase | Power Query · DAX | ![](projects/nom-du-projet/images/cover.png) -->
+[projet](projects/projet) | Question métier en une phrase | Power Query · DAX | ![](projects/nom-du-projet/images/cover.png)
 
 ## Formation
 Parcours d’apprentissage guidé, conservé en trace des compétences acquises..
@@ -38,5 +38,6 @@ ___
 
 <div align="center"><hr><h2><b>Contenu connexes</b></h2></div>
 
-<a href="https://github.com/MiKL5/business-intelligence"><img src="https://github.com/MiKL5/business-intelligence/raw/main/assets/atomicBi.png" alt="Business intelligence" align="center" height="16"> Business Intelligence</a>  
-<a href="https://github.com/MiKL5/TSQL/"><img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Microsoft_SQL_Server_2025_icon.svg" alt="Microsoft SQL Server" align="center" height="16"> SQL server</a>
+<a href="https://github.com/MiKL5/business-intelligence"><img src="https://github.com/MiKL5/business-intelligence/raw/main/assets/icons/bi.png" alt="Business intelligence" align="center" height="16">&nbsp;Business Intelligence</a>  
+<a href="https://github.com/MiKL5/TSQL/"><img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Microsoft_SQL_Server_2025_icon.svg" alt="Microsoft SQL Server" align="center" height="16">&nbsp;SQL server</a>  
+<a href="https://github.com/MiKL5/PostgreSQL"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Postgresql_elephant.svg/langfr-1920px-Postgresql_elephant.svg.png" alt="PostgreSQL" align="center" height="16">&nbsp;PostgreSQL</a>
